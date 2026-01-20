@@ -1,0 +1,5 @@
+{
+  "name": "Monthly Sales Analytics Dashboard",
+  "description": "A professional sales dashboard for analyzing CSV data, featuring monthly trends, product-specific breakdowns, and interactive visualizations.",
+  "requestFramePermissions": []
+}
